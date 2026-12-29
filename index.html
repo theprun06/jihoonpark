@@ -113,6 +113,7 @@ h2:focus,h1:focus{outline:none}
 @media(max-width:680px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.tiles a{min-height:170px;padding:16px 16px 18px}.tiles b{font-size:40px}.tiles span{font-size:15px}}
 @media(max-width:480px){[data-view=home] nav{display:none}[data-view=home] h1{padding-top:.18em}.home{min-height:36px}nav{gap:0 6px;justify-content:space-between}nav a:not(.home){font-size:13.6px}}
 main,footer{position:relative;margin-top:-1px}
+.org .full{font-weight:600;margin:2px 0 4px}
 </style>
 <script>document.documentElement.dataset.view=(/^#(project|work|campus|education|photos|contact)$/.exec(location.hash)||[,'home'])[1]</script>
 </head>
@@ -185,8 +186,8 @@ main,footer{position:relative;margin-top:-1px}
   <h2>On campus</h2>
   <ul class="org">
     <li><h3>Applied Analytics Club</h3><p><b>Project member</b><br>Hotel and home price research for the Seattle sports project.</p></li>
-    <li><h3>KSEA</h3><p><b>Planning team</b><br>Created and planned a <span lang="ko">수능</span> (CSAT) event for UW students, based on Korea’s college entrance exam.</p></li>
-    <li><h3>KSU</h3><p><b>Marketing team</b><br>I take photos and videos at KSU events such as Halloween, and make videos for sponsoring U District restaurants such as Cafe on the Ave.</p></li>
+    <li><div><h3>KSEA</h3><p class="full">Korean-American Scientists and Engineers Association</p></div><p><b>Planning team</b><br>Created and planned a <span lang="ko">수능</span> (CSAT) event for UW students, based on Korea’s college entrance exam.</p></li>
+    <li><div><h3>KSU</h3><p class="full">Korean Student Union</p></div><p><b>Marketing team</b><br>I take photos and videos at KSU events such as Halloween, and make videos for sponsoring U District restaurants such as Cafe on the Ave.</p></li>
     <li><h3>Golf club</h3><p><b>Member</b><br>University of Washington</p></li>
   </ul>
 </div></div><a class="next" href="#education"><span>Next</span><b>Education</b></a></section>
