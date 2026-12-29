@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jihoon Park</title>
+<meta name="description" content="University of Washington student in Seattle. See my data project on sports and prices, work experience, campus teams and photography.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jihoon Park | Portfolio">
+<meta property="og:description" content="University of Washington student in Seattle. See my data project on sports and prices, work experience, campus teams and photography.">
+<meta property="og:image" content="https://theprun06.github.io/jihoonpark/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://theprun06.github.io/jihoonpark/">
+<link rel="canonical" href="https://theprun06.github.io/jihoonpark/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%230b1a21' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23ffd58a' d='M7 7h7v7H7zM18 7h7v7h-7zM7 18h7v7H7z'/%3E%3Cpath fill='%232a4a59' d='M18 18h7v7h-7z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Figtree:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--night:#0b1a21;--gold:#ffd58a;--red:#a5382e;--blue:#416289;--ink:#12313a;--accent:#ff8f6b;
+--sun:#f6e6c4;--mt:#3c5a72;--mts:#2d475d;--snow:#d5dfe8;--snows:#9fb2c2;--far:#24475a;--city:#173a4b;--citys:#112f3e;--w1:#174a5b;--w2:#08313c;--tree:#0a3a38;--trees:#072c2c;--needle:#e6edf0;--needles:#a3b6bf;
+--big:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{color-scheme:dark;margin:0;background:var(--night);color:#eef5f4;font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,figure{margin:0}ul{padding:0;list-style:none}a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:4px}
+.in{max-width:1240px;margin:auto}
+.band{padding:clamp(64px,8vw,120px) max(4vw,20px)}
+h1,h2,.huge,.org h3,.mail{font-family:var(--big)}
+h2{font-size:clamp(50px,8vw,104px);line-height:.92;font-weight:900;letter-spacing:-.01em;text-wrap:balance}
+h3{font-size:23px;line-height:1.2;font-weight:700}
+header{position:relative;background:linear-gradient(#0a2236,#234058 30%,#8a5a68 74%);background-color:var(--trees);overflow:hidden}
+#sky{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+nav{display:flex;flex-wrap:wrap;gap:0 26px;padding:14px max(4vw,20px) 0;position:relative;z-index:3}
+nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}
+nav a:hover,.mail:hover{text-decoration:underline;text-underline-offset:6px}
+h1{font-size:21.4vw;line-height:.84;font-weight:900;letter-spacing:-.015em;text-align:center;white-space:nowrap;color:#fff;padding-top:.06em}
+header svg{display:block;position:relative;width:100%;height:max(290px,37vw);margin-top:-7.2vw;cursor:crosshair}
+.shore{background:var(--trees);position:relative;z-index:3;padding:14px max(4vw,20px) 44px}
+.shore .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 64px;align-items:start}
+.hello{font-size:clamp(19px,1.9vw,24px);line-height:1.4;font-weight:500}
+.read{display:flex;align-items:center;gap:18px;line-height:1.35;min-height:76px}
+.read b{font:900 76px/1 var(--big);color:var(--gold);min-width:1.55em}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+button{font:600 16px/1.2 Figtree,system-ui,sans-serif;min-height:44px;padding:0 17px;border-radius:22px;border:1.5px solid #ffffff80;background:none;color:#fff;cursor:pointer}
+button:hover{border-color:var(--gold)}button[aria-pressed=true],button.main{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.w{fill:#2a4a59;transition:fill .5s}.w.on{fill:var(--gold)}
+#glow{opacity:0;transition:opacity .6s}#glow.on{opacity:1}
+#ferry{animation:sail 60s ease-in-out infinite alternate}@keyframes sail{from{transform:translateX(-50px)}to{transform:translateX(110px)}}
+#stars circle:nth-child(3n){animation:tw 4s ease-in-out infinite alternate}@keyframes tw{to{opacity:.15}}
+.by{color:#a9c1c4;font-weight:600;margin-bottom:14px}
+.lede{max-width:33em;font-size:clamp(19px,2vw,24px);line-height:1.42;margin-top:26px}
+.act{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px 72px;align-items:center;padding-top:clamp(56px,7vw,100px)}
+.act h3{font-size:clamp(25px,2.7vw,34px);letter-spacing:-.01em;margin-bottom:14px}.act p{color:#b9cdd0;max-width:34em}
+.huge{font-size:clamp(150px,25vw,330px);line-height:.8;font-weight:900;letter-spacing:-.02em;color:var(--gold)}
+.bar span{display:flex;justify-content:space-between;align-items:end;gap:12px;font-weight:600}.bar+.bar{margin-top:20px}
+.bar b{font:900 clamp(48px,5.6vw,72px)/1 var(--big)}
+.bar i{display:block;height:44px;background:#4f7f8f;transform-origin:0 0}.bar.hot i{background:var(--accent)}.bar.hot b{color:var(--accent)}
+.game label{display:block;font-weight:600;margin-bottom:2px}
+.game output{font:900 clamp(80px,10vw,130px)/1 var(--big);color:var(--accent);display:block}
+input[type=range]{width:100%;height:44px;accent-color:var(--accent);cursor:pointer;margin:0 0 10px}
+.game #ans{min-height:3.2em;margin-top:14px;color:#eef5f4;font-weight:600}
+.how{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 72px;margin-top:clamp(56px,7vw,100px);padding-top:32px;border-top:1px solid #ffffff38}
+.how p{color:#b9cdd0;margin-top:6px}.how p.src{font-size:14px;margin:0}
+.go{display:inline-flex;align-items:center;justify-self:start;align-self:start;min-height:52px;padding:0 26px;border-radius:26px;background:var(--gold);color:var(--ink);font-weight:700;text-decoration:none}.go:hover{background:#fff}
+.dusk{background:var(--red);color:#fff}
+.jobs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 32px;margin-top:clamp(32px,4vw,56px)}
+.jobs svg{display:block;width:100%;height:auto;aspect-ratio:9/6;margin-bottom:22px}
+.jobs p{color:#ffe3dc}.jobs .role{color:#fff;font-weight:700;margin:4px 0}
+.jobs ul{margin-top:16px}.jobs li{padding-left:20px;position:relative;margin-top:10px;font-size:16px}
+.jobs li::before{content:"";position:absolute;left:0;top:.52em;width:8px;height:9px;background:var(--gold)}
+.day{background:var(--blue);color:#fff}
+.org{margin-top:clamp(28px,4vw,48px)}
+.org li{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:4px 40px;align-items:center;border-top:1px solid #ffffff5c;padding:18px 0}
+.org h3{font-size:clamp(40px,5.6vw,74px);line-height:1;font-weight:800}.org p{font-size:18px}
+.noon{color-scheme:light;background:#fff;color:var(--ink)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px}
+.edu{margin-top:30px}.edu li{border-top:1px solid #cbdadb;padding:20px 0}.edu p{color:#47626a}
+.ph{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 64px;align-items:end}.ph p{font-size:19px}.ph a{font-weight:700}
+#photos{padding-bottom:0}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin:clamp(32px,4vw,56px) calc(-1*max(4vw,20px)) 0}
+figure img{display:block;width:100%;height:auto}.gal figure:first-child{grid-column:1/-1}
+.gal figure:first-child img{aspect-ratio:2/1;object-fit:cover;object-position:50% 62%}
+figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 20px;padding:12px max(1.6vw,20px) 22px}figcaption span{color:#a9c1c4}
+footer{color-scheme:light;background:var(--gold);color:var(--ink)}
+.mail{display:inline-block;font-size:clamp(46px,9.5vw,132px);line-height:1;font-weight:900;text-decoration:none;margin:10px 0 14px}
+footer p{font-size:19px;font-weight:600}
+@supports(animation-timeline:view()){.bar i{animation:grow linear both;animation-timeline:view();animation-range:entry 0% cover 30%}@keyframes grow{from{transform:scaleX(0)}}}
+@media(max-width:860px){.jobs{grid-template-columns:minmax(0,1fr);max-width:620px}.shore .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:680px){.act,.how,.two,.ph,.gal,.org li{grid-template-columns:minmax(0,1fr)}h1 span{display:block}h1{font-size:36vw;line-height:.88}header svg{margin-top:-9vw}.gal figure:first-child img{aspect-ratio:auto}.huge{font-size:44vw}}
+@media(max-width:480px){nav{gap:0 14px}nav a{font-size:15px}nav .opt{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header id="top">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <nav aria-label="Main"><a href="#project">Project</a><a href="#work">Work</a><a href="#campus">Campus</a><a href="#education" class="opt">Education</a><a href="#photos">Photos</a><a href="#contact">Contact</a></nav>
+  <h1><span>Jihoon</span> <span>Park</span></h1>
+  <svg viewBox="0 0 1200 480" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of the Seattle skyline with the Space Needle, Mount Rainier, a stadium, a ferry and a golf flag. One hundred hotel windows light up to show occupancy">
+    <defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop stop-color="var(--w1)"/><stop offset="1" stop-color="var(--w2)"/></linearGradient>
+    <linearGradient id="b" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#ffe9b8" stop-opacity=".55"/><stop offset="1" stop-color="#ffe9b8" stop-opacity="0"/></linearGradient><clipPath id="m"><path d="M170 330C300 290 370 200 440 130Q470 98 500 104Q530 92 556 124C630 210 710 292 850 330Z"/></clipPath></defs>
+    <g id="stars" fill="#fff"></g><circle cx="1085" cy="178" r="38" fill="var(--sun)"/>
+    <g clip-path="url(#m)"><path fill="var(--mt)" d="M150 80h720v260H150z"/><path fill="var(--mts)" d="M510 90Q500 180 560 230T600 340H880V90Z"/>
+      <path fill="var(--snow)" d="M380 80H640V215L606 196 590 236 560 200 538 250 508 202 480 246 456 196 424 226 402 190 370 212Z"/>
+      <path fill="var(--snows)" d="M510 90Q502 170 524 224L538 250 560 200 590 236 606 196 650 220V80Z"/></g>
+    <path fill="var(--far)" d="M0 300Q120 262 250 292T520 290T800 286T1040 280T1200 292V370H0Z"/>
+    <path fill="var(--citys)" d="M968 352V300H1004V282H1040V318H1076V296H1108V352ZM120 352V316H160V298H196V324H236V306H276V352Z"/>
+    <g id="glow"><path fill="url(#b)" d="M836 300L800 170H880ZM946 300L906 170H986Z"/><ellipse cx="891" cy="318" rx="62" ry="14" fill="#ffe9b8" opacity=".75"/></g>
+    <path fill="var(--citys)" d="M822 352L832 318H950L960 352Z"/><path fill="var(--w1)" d="M822 352L832 318H891V352Z"/><path d="M824 322Q891 254 958 322" fill="none" stroke="var(--needle)" stroke-width="6"/><path d="M838 326Q891 280 944 326" fill="none" stroke="var(--needles)" stroke-width="4"/>
+    <g id="city"></g>
+    <g><path fill="var(--needle)" d="M744 352Q764 260 762 172H774Q772 260 792 352H780L768 250 756 352Z"/><path fill="var(--needles)" d="M768 172H774Q772 260 792 352H780L768 250Z"/>
+      <path fill="var(--needle)" d="M724 160Q768 146 812 160L792 174H744Z"/><path fill="var(--needles)" d="M768 153Q792 153 812 160L792 174H768Z"/><path fill="var(--accent)" d="M740 154Q768 132 796 154Q768 147 740 154Z"/><path fill="var(--needle)" d="M766 98h4l2 42h-8z"/><path fill="var(--needles)" d="M752 262h32v7h-32z"/></g>
+    <path fill="url(#w)" d="M0 350H1200V480H0Z"/><use href="#city" transform="translate(0 563) scale(1 -.6)" opacity=".22"/>
+    <g stroke="var(--snow)" stroke-width="3" stroke-linecap="round" opacity=".4"><path d="M330 372h70M620 380h110M800 366h60M690 412h60M960 392h90M120 384h60"/></g>
+    <g id="ferry"><g transform="translate(-20 20)"><path fill="var(--w2)" opacity=".5" d="M432 401h196l-22 9H452z"/><path fill="var(--needle)" d="M424 380H636L618 402H442Z"/><path fill="var(--tree)" d="M428 386H631L627 391H433Z"/><path fill="var(--needle)" d="M448 362H612V380H448Z"/><path fill="var(--needles)" d="M476 348H584V362H476Z"/><path fill="var(--citys)" d="M458 367H602V373H458ZM486 352H574V357H486Z"/><path fill="var(--accent)" d="M522 332h16v16h-16z"/></g>
+    </g><path fill="var(--trees)" d="M0 480V462Q300 444 640 466V480Z"/><path fill="var(--tree)" d="M560 480Q690 424 850 428T1200 396V480Z"/><path fill="var(--trees)" d="M760 480Q930 440 1200 436V480Z"/>
+    <ellipse cx="850" cy="437" rx="13" ry="3.5" fill="var(--trees)"/><path d="M850 437V362" stroke="var(--needle)" stroke-width="4"/><path fill="var(--accent)" d="M852 362L892 375 852 389Z"/><circle cx="812" cy="437" r="5" fill="var(--needle)"/>
+    <g id="trees"></g>
+    <path fill="var(--trees)" d="M0 473H1200V480H0Z"/>
+  </svg>
+  <div class="shore"><div class="in">
+    <p class="hello">I’m a University of Washington student. I’ve worked a Starbucks bar, a clinic front desk in Seoul and a school kitchen, and studied what sports do to Seattle’s hotel and home prices for a club project.</p>
+    <div><div class="read" aria-live="polite"><b id="pct">90%</b><p id="cap">of Seattle hotel rooms were booked during the Seahawks playoffs. Each lit window is 1%.</p></div>
+    <div class="pick" id="pick" role="group" aria-label="Choose an event to light the hotel windows"></div></div>
+  </div></div>
+</header>
+<main>
+<section class="band" id="project"><div class="in">
+  <p class="by">My part of a group project, UW Applied Analytics Club, November 2026</p>
+  <h2>Do sports make Seattle more expensive?</h2>
+  <p class="lede">For hotels, yes, for a few nights at a time. For homes near the stadiums, the data showed no sign of it. Our group looked at how pro sports affect the local economy, and I worked on hotel and home prices.</p>
+  <div class="act"><div class="huge">+19%</div><div><h3>Hotel prices jump the night before a Seahawks home game</h3><p>That is about $45 more a night within 5 miles of Lumen Field. Fans arrive a day early, so the night before rises more than game night itself (+11%).</p></div></div>
+  <div class="act"><div><h3>The World Cup raised prices without adding many guests</h3><p>June 19, 2026 match day against the same date in 2025. Rates reached $340. On the June 15 match day, occupancy fell 9.8%.</p></div>
+    <div><div class="bar hot"><span>Room rate<b>+64%</b></span><i style="width:100%"></i></div><div class="bar"><span>Rooms filled<b>+3%</b></span><i style="width:4.7%"></i></div></div></div>
+  <div class="act"><div class="game"><label for="guess">Seattle home values rose 43% in ten years. How much did Pioneer Square, beside the stadiums, rise?</label>
+      <output id="val" for="guess">+30%</output><input type="range" id="guess" min="0" max="80" value="30"><button type="button" class="main" id="check">Check my guess</button><p id="ans" aria-live="polite"></p></div>
+    <div><h3>Homes beside the stadiums grew far less than the city</h3><p>I compared home values from October 2016 to October 2026. Across 23 ZIP codes, growth was higher farther from Lumen Field (r = 0.69).</p></div></div>
+  <div class="how">
+    <div><h3>How I tested it</h3><p>For homes, I wrote a Python script that downloaded and cleaned 26 years of Zillow data, 10,303 monthly values in all. Census data gave each ZIP code’s distance from the stadiums. Hotel figures came from published studies.</p></div>
+    <div><h3>What the data can’t prove</h3><p>This is correlation, not proof. Stadium areas are mostly condos, and remote work hit downtown hard. The next step is a difference-in-differences test on daily hotel prices.</p></div>
+    <a class="go" href="https://claude.ai/artifact/RVERZb2a7wU7uvXGHLA1kp">See the full slides</a>
+    <p class="src">Sources: Engine NFL hotel study 2025–26; CoStar/STR via news coverage; Visit Seattle; Zillow Home Value Index; US Census. Hotel occupancy at the top of this page comes from the same slides.</p>
+  </div>
+</div></section>
+<section class="band dusk" id="work"><div class="in">
+  <h2>Work experience</h2>
+  <div class="jobs">
+<article><svg viewBox="0 0 360 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#f2b08a" d="M0 0h360v200H0z"/><path fill="#c96f4a" d="M0 158h360v42H0z"/><path fill="#a9532f" d="M128 172h150l-20 10H140z"/><path fill="#fff" d="M134 62h92l-12 114h-68z"/><path fill="#dfe8e8" d="M186 62h40l-12 114h-28z"/><path fill="#0e4a58" d="M139 100h82l-5 44h-72z"/><path fill="#0a3843" d="M186 100h35l-5 44h-30z"/><path fill="#12313a" d="M128 50h104v14H128zM138 38h84v12h-84z"/><path fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" d="M166 28q-8-9 0-18M192 28q-8-9 0-18"/></svg><h3>Starbucks</h3><p class="role">Barista &amp; Operations Team Member</p><p>Seattle, WA<br>June 2026 – present</p>
+    <ul><li>Handle 80–100 transactions an hour at peak with high accuracy.</li><li>Manage inventory flow, daily restocking and shipment unloading to prevent order bottlenecks.</li><li>Split tasks across a six-person shift team and keep to food safety standards.</li></ul></article>
+<article><svg viewBox="0 0 360 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#8fd0dc" d="M0 0h360v200H0z"/><path fill="#5fa9b8" d="M0 164h360v36H0z"/><path fill="#0e4a58" d="M112 24h112v160H112z"/><path fill="#fff" d="M122 38h92v136h-92z"/><path fill="#c8401f" d="M144 16h48v22h-48z"/><path fill="#8fb9c2" d="M150 62h52v7h-52zM150 88h52v7h-52zM150 114h52v7h-52zM150 140h34v7h-34z"/><path fill="none" stroke="#c8401f" stroke-width="5" d="M131 65l4 4 8-9M131 91l4 4 8-9M131 117l4 4 8-9"/><path fill="#ffd58a" d="M246 74l12 4-26 88-9 13-3-17z"/></svg><h3>ENT Clinic</h3><p class="role">Medical Receptionist &amp; Records Assistant</p><p>Seoul, South Korea<br>May 2023 – August 2025, seasonal</p>
+    <ul><li>Entered digital patient intake records and verified identification under strict privacy rules.</li><li>Worked directly with medical staff to keep patients moving from reception to treatment.</li><li>Handled confidential documents, record audits, archiving and patient questions.</li></ul></article>
+<article><svg viewBox="0 0 360 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#0e4a58" d="M0 0h360v200H0z"/><path fill="#0a3843" d="M0 172h360v28H0z"/><circle cx="142" cy="88" r="22" fill="#e2603d"/><circle cx="184" cy="82" r="24" fill="#c8401f"/><circle cx="224" cy="90" r="20" fill="#e2603d"/><path fill="#7fb069" d="M182 60q4-18 22-20-2 18-22 20zM140 68q0-14 14-18 2 14-14 18z"/><path fill="#e9b872" d="M106 94h148v78H106z"/><path fill="#c98f49" d="M106 116h148v6H106zM106 142h148v6H106zM226 94h28v78h-28z"/><circle cx="130" cy="176" r="9" fill="#e9f3f2"/><circle cx="230" cy="176" r="9" fill="#e9f3f2"/></svg><h3>The Stony Brook School Dining Services</h3><p class="role">Kitchen Operations Lead</p><p>Stony Brook, NY<br>September 2024 – May 2026, community service</p>
+    <ul><li>Supervised student volunteers staging, sorting and portioning food for campus-wide dining programs.</li><li>Coordinated supply carts and heavy freight safely across several dining buildings.</li><li>Kept the stockroom organized and on a rotation schedule.</li></ul></article>
+  </div></div></section>
+<section class="band day" id="campus"><div class="in">
+  <h2>On campus</h2>
+  <ul class="org">
+    <li><h3>Applied Analytics Club</h3><p>Hotel and home price research for the Seattle sports project</p></li>
+    <li><h3>KSEA</h3><p>Planning team</p></li>
+    <li><h3>KSU</h3><p>Marketing team</p></li>
+    <li><h3>Golf club</h3><p>Member, University of Washington</p></li>
+  </ul>
+</div></section>
+<section class="band noon" id="education"><div class="in two">
+  <div><h2>Education</h2><ul class="edu"><li><h3>University of Washington</h3><p>Undergraduate student, Seattle, WA<br>Expected graduation June 2030</p></li><li><h3>The Stony Brook School</h3><p>High school diploma, Stony Brook, NY<br>Graduated May 2026</p></li></ul></div>
+  <div><h2>Skills</h2><ul class="edu"><li><h3>Languages</h3><p>Korean (native), English (fluent)</p></li><li><h3>Data</h3><p>Python for downloading and cleaning data</p></li><li><h3>Records</h3><p>Records management, data digitization, document archiving</p></li><li><h3>Operations</h3><p>Inventory staging, material handling, fast-paced customer service</p></li></ul></div>
+</div></section>
+<section class="band" id="photos"><div class="in ph"><h2>Photography</h2><p>I shoot on Fujifilm cameras and post as FollowTheLight, <span lang="ko">빛을 따라서</span>. See more on Instagram at <a href="https://www.instagram.com/ftl2025_/">@ftl2025_</a>.</p></div>
+  <div class="gal">
+    <figure><img src="photos/fireworks.jpg" width="1554" height="1088" loading="lazy" alt="Two pink fireworks bursting over a river at night, with a lit orange truss bridge and long white and red trails of highway traffic"><figcaption><b>Fireworks over the river</b><span>47mm, f/8, 6 seconds, ISO 200</span></figcaption></figure>
+    <figure><img src="photos/gull-moon.jpg" width="1554" height="1088" loading="lazy" alt="A gull gliding across a clear blue sky above a pale daytime moon"><figcaption><b>Gull and daytime moon</b><span>90mm, f/2, 1/640 second, ISO 200</span></figcaption></figure>
+    <figure><img src="photos/sunset-plane.jpg" width="1554" height="1088" loading="lazy" alt="A plane flying low over a half-set sun, with a deep red sky and dark water below"><figcaption><b>Plane over the setting sun</b><span>200mm, f/8, 1/640 second, ISO 400</span></figcaption></figure>
+  </div>
+</section>
+</main>
+<footer class="band" id="contact"><div class="in"><h2 style="font-size:clamp(30px,4vw,48px)">Get in touch</h2><a class="mail" href="mailto:jihoop@uw.edu">jihoop@uw.edu</a><p>Seattle, WA</p></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)');
+$('stars').innerHTML=Array.from({length:60},(_,i)=>`<circle cx="${i*197%1200}" cy="${i*71%190}" r="${1+i%3*.4}" opacity="${.35+i%4*.15}"/>`).join('');
+// fireworks
+const cv=$('sky'),cx=cv.getContext('2d'),hero=$('top');let P=[],run=0,last=0;
+const tick=t=>{const d=Math.min((t-last)/16.7,3)||1;last=t;cx.clearRect(0,0,cv.width,cv.height);
+P=P.filter(p=>(p.l-=.013*d)>0);
+for(const p of P){const ox=p.x,oy=p.y;p.vx*=.975;p.vy=p.vy*.975+.035*p.s*d;p.x+=p.vx*d;p.y+=p.vy*d;cx.globalAlpha=Math.min(1,p.l*1.6);cx.strokeStyle=p.c;cx.lineWidth=2.2*p.s;cx.beginPath();cx.moveTo(ox-p.vx*2,oy-p.vy*2);cx.lineTo(p.x,p.y);cx.stroke()}
+cx.globalAlpha=1;if(P.length)requestAnimationFrame(tick);else run=0};
+const burst=(x,y)=>{if(calm.matches)return;const s=Math.min(devicePixelRatio||1,2),b=hero.getBoundingClientRect();
+if(cv.width!==Math.round(b.width*s)||cv.height!==Math.round(b.height*s)){cv.width=Math.round(b.width*s);cv.height=Math.round(b.height*s)}
+const C=['#ff6f7d','#ffb3a8','#ffd58a'],k=Math.max(.6,Math.min(1.2,b.width/1000));
+for(let i=0;i<90;i++){const a=i/90*6.283,v=(2+Math.random()*4.4)*s*k;P.push({x:x*s,y:y*s,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:.7+Math.random()*.4,c:C[i%3],s})}
+if(!run){run=1;last=performance.now();requestAnimationFrame(tick)}};
+const salvo=n=>{const b=hero.getBoundingClientRect(),q=hero.querySelector('svg').getBoundingClientRect(),y=q.top-b.top;for(let i=0;i<n;i++)setTimeout(()=>burst(b.width*(.12+Math.random()*.76),y+q.height*(Math.random()*.4-.05)),i*330)};
+hero.querySelector('svg').addEventListener('click',e=>{const b=hero.getBoundingClientRect();burst(e.clientX-b.left,e.clientY-b.top)});
+// hotel windows
+const R=[4,5,3,6,5,8,6,6,4,3],city=$('city');
+city.innerHTML=R.map((n,i)=>{const x=316+i*42,h=n*17+14,y=352-h;let g=`<path fill="var(--city)" d="M${x} ${y}h40v${h}h-40z"/><path fill="var(--citys)" d="M${x+33} ${y}h7v${h}h-7z"/>`;
+for(let r=0;r<n;r++)for(let c=0;c<2;c++)g+=`<path class="w" d="M${x+5+c*14} ${y+9+r*17}h9v10h-9z"/>`;return g}).join('');
+const W=[...city.querySelectorAll('.w')].map((e,i)=>[i*37%100,e]);
+const E=[['January weekend',55,'55%','of Seattle hotel rooms are booked on a typical January weekend.'],
+['World Cup match',84.1,'84%','of Seattle hotel rooms were booked on the busier of two World Cup match days in 2026.'],
+['Seahawks playoffs',90,'90%','of Seattle hotel rooms were booked during the Seahawks playoffs.'],
+['MLB All-Star Week',95.8,'96%','of downtown hotel rooms were booked during All-Star Week in July 2023.']];
+const pick=$('pick');
+pick.innerHTML=E.map((e,i)=>`<button type="button" id="ev${i}">${e[0]}</button>`).join('');
+const show=i=>{[...pick.children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i));const e=E[i];
+W.forEach(([k,w])=>w.classList.toggle('on',k<Math.round(e[1])));$('glow').classList.toggle('on',i>0);
+$('pct').textContent=e[2];$('cap').textContent=e[3]+' Each lit window is 1%.';if(i)salvo(i+2)};
+pick.addEventListener('click',e=>{const i=[...pick.children].indexOf(e.target);if(i>=0)show(i)});show(2);
+// guess
+const g=$('guess'),lab=()=>{$('val').textContent='+'+g.value+'%'};
+g.addEventListener('input',()=>{lab();$('ans').textContent=''});lab();
+$('check').addEventListener('click',()=>{const n=+g.value,d=Math.abs(n-9);$('val').textContent='+9%';
+$('ans').textContent=(d<=2?`You guessed ${n}%. Very close.`:`You guessed ${n}%, ${d} points too ${n>9?'high':'low'}.`)+' Pioneer Square rose just 9%, against 43% for Seattle overall.'});
+const T=[[950,446,74],[990,444,100],[1035,446,84],[1080,442,120],[1130,444,92],[1175,442,112]];
+document.getElementById('trees').innerHTML=T.map(([x,y,h])=>[0,1,2].map(k=>{const t=y-h+k*h*.24,b=t+h*.5,w=h*(.17+k*.07);return `<path fill="var(--tree)" d="M${x} ${t}L${x+w} ${b}H${x-w}Z"/><path fill="var(--trees)" d="M${x} ${t}L${x+w} ${b}H${x}Z"/>`}).join('')).join('');
+}
+</script>
+</body>
+</html>
