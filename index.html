@@ -30,16 +30,16 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid curre
 h1,h2,.huge,.org h3,.mail{font-family:var(--big)}
 h2{font-size:clamp(50px,8vw,104px);line-height:.92;font-weight:900;letter-spacing:-.01em;text-wrap:balance}
 h3{font-size:23px;line-height:1.2;font-weight:700}
-header{position:relative;background:linear-gradient(#0a2236,#234058 30%,#8a5a68 74%);background-color:var(--trees);overflow:hidden}
-#sky{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+header{position:relative;overflow:hidden;background:var(--night)}[data-view=home] header{background:linear-gradient(#0a2236,#234058 max(24vw,190px),#8a5a68 max(50vw,440px))}.stage{background:linear-gradient(var(--night),#234058 14vw,#8a5a68 34vw)}
+#scene{position:relative}#sky{position:absolute;left:0;top:-14vw;width:100%;height:calc(100% + 14vw);pointer-events:none;z-index:2}
 nav{display:flex;flex-wrap:wrap;gap:0 26px;padding:14px max(4vw,20px) 0;position:relative;z-index:3}
 nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}
 nav a:hover,.mail:hover{text-decoration:underline;text-underline-offset:6px}
 h1{font-size:21.4vw;line-height:.84;font-weight:900;letter-spacing:-.015em;text-align:center;white-space:nowrap;color:#fff;padding-top:.06em}
-header svg{display:block;position:relative;width:100%;height:max(290px,37vw);margin-top:-7.2vw;cursor:crosshair}
+#scene svg{display:block;position:relative;width:100%;height:max(290px,37vw);cursor:crosshair}#slot-home{margin-top:-7.2vw}
 .shore{background:var(--trees);position:relative;z-index:3;padding:14px max(4vw,20px) 44px}
-.shore .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 64px;align-items:start}
-.hello{font-size:clamp(19px,1.9vw,24px);line-height:1.4;font-weight:500}
+.ctl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 64px;align-items:center}
+.hello{max-width:36em;font-size:clamp(19px,1.9vw,24px);line-height:1.4;font-weight:500}
 .read{display:flex;align-items:center;gap:18px;line-height:1.35;min-height:76px}
 .read b{font:900 76px/1 var(--big);color:var(--gold);min-width:1.55em}
 .pick{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
@@ -78,7 +78,7 @@ input[type=range]{width:100%;height:44px;accent-color:var(--accent);cursor:point
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px}
 .edu{margin-top:30px}.edu li{border-top:1px solid #cbdadb;padding:20px 0}.edu p{color:#47626a}
 .ph{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 64px;align-items:end}.ph p{font-size:19px}.ph a{font-weight:700}
-#photos{padding-bottom:0}
+.ph0{padding-bottom:0}
 .gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin:clamp(32px,4vw,56px) calc(-1*max(4vw,20px)) 0}
 figure img{display:block;width:100%;height:auto}.gal figure:first-child{grid-column:1/-1}
 .gal figure:first-child img{aspect-ratio:2/1;object-fit:cover;object-position:50% 62%}
@@ -87,18 +87,41 @@ footer{color-scheme:light;background:var(--gold);color:var(--ink)}
 .mail{display:inline-block;font-size:clamp(46px,9.5vw,132px);line-height:1;font-weight:900;text-decoration:none;margin:10px 0 14px}
 footer p{font-size:19px;font-weight:600}
 @supports(animation-timeline:view()){.bar i{animation:grow linear both;animation-timeline:view();animation-range:entry 0% cover 30%}@keyframes grow{from{transform:scaleX(0)}}}
-@media(max-width:860px){.jobs{grid-template-columns:minmax(0,1fr);max-width:620px}.shore .in{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:680px){.act,.how,.two,.ph,.gal,.org li{grid-template-columns:minmax(0,1fr)}h1 span{display:block}h1{font-size:36vw;line-height:.88}header svg{margin-top:-9vw}.gal figure:first-child img{aspect-ratio:auto}.huge{font-size:44vw}}
-@media(max-width:480px){nav{gap:0 14px}nav a{font-size:15px}nav .opt{display:none}}
+@media(max-width:860px){.jobs{grid-template-columns:minmax(0,1fr);max-width:620px}.ctl{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:680px){.act,.how,.two,.ph,.gal,.org li{grid-template-columns:minmax(0,1fr)}h1 span{display:block}h1{font-size:36vw;line-height:.88}#slot-home{margin-top:-9vw}.gal figure:first-child img{aspect-ratio:auto}.huge{font-size:44vw}}
+@media(max-width:480px){nav{gap:0 14px}nav a{font-size:15px}.home{flex:1 0 100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+[data-view] [data-v]{display:none}
+[data-view=home] [data-v=home],[data-view=project] [data-v=project],[data-view=work] [data-v=work],[data-view=campus] [data-v=campus],[data-view=education] [data-v=education],[data-view=photos] [data-v=photos],[data-view=contact] [data-v=contact]{display:block}
+.home{font:800 25px/1 var(--big);margin-right:auto}[data-view=home] .home{display:none}
+nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:7px;text-decoration-color:var(--gold)}
+nav{padding-bottom:10px}[data-view=home] nav{padding-bottom:0}
+[data-view=work] header{background:var(--red)}[data-view=campus] header{background:var(--blue)}
+[data-view=education] header{background:#fff;color:var(--ink)}[data-view=contact] header{background:var(--gold);color:var(--ink)}
+[data-view=education] nav a,[data-view=contact] nav a{text-decoration-color:var(--red)}
+[data-view=contact] footer{min-height:calc(100svh - 68px)}
+main .band{padding-top:clamp(36px,5vw,72px)}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:var(--trees);position:relative;z-index:3}
+.tiles a{display:flex;flex-direction:column;justify-content:flex-end;min-height:clamp(170px,20vw,260px);padding:22px max(1.8vw,20px);text-decoration:none;color:#fff;background:var(--night)}
+.tiles b{font:900 clamp(44px,5.6vw,76px)/.95 var(--big);transition:transform .25s}.tiles span{font-weight:600;margin-top:8px;font-size:17px;line-height:1.35}
+.tiles a:hover b,.tiles a:focus-visible b,.next:hover b{transform:translateX(12px)}.tiles a:focus-visible{outline-offset:-7px}
+.tiles .t-project b{color:var(--gold)}.tiles .t-work{background:var(--red)}.tiles .t-campus{background:var(--blue)}.tiles .t-education{background:#fff;color:var(--ink)}.tiles .t-contact{background:var(--gold);color:var(--ink)}
+.tiles .t-photos{background:linear-gradient(#0b1a2100,#0b1a21e6 85%),url(photos/fireworks.jpg) 50% 45%/cover}
+.next{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 22px;padding:30px max(4vw,20px) 34px;text-decoration:none;border-top:1px solid #ffffff4d}.noon .next{border-color:#cbdadb}
+.next span{font-weight:600}.next b{font:900 clamp(44px,6.4vw,84px)/1 var(--big);transition:transform .25s}.next:focus-visible{outline-offset:-6px}
+h2:focus,h1:focus{outline:none}
+@media(max-width:680px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.tiles a{min-height:170px;padding:16px 16px 18px}.tiles b{font-size:40px}.tiles span{font-size:15px}}
+@media(max-width:480px){[data-view=home] nav{display:none}[data-view=home] h1{padding-top:.18em}.home{min-height:36px}nav{gap:0 6px;justify-content:space-between}nav a:not(.home){font-size:13.6px}}
+main,footer{position:relative;margin-top:-1px}
 </style>
+<script>document.documentElement.dataset.view=(/^#(project|work|campus|education|photos|contact)$/.exec(location.hash)||[,'home'])[1]</script>
 </head>
 <body>
 <header id="top">
-  <canvas id="sky" aria-hidden="true"></canvas>
-  <nav aria-label="Main"><a href="#project">Project</a><a href="#work">Work</a><a href="#campus">Campus</a><a href="#education" class="opt">Education</a><a href="#photos">Photos</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Main"><a class="home" href="#home">Jihoon Park</a><a href="#project">Project</a><a href="#work">Work</a><a href="#campus">Campus</a><a href="#education">Education</a><a href="#photos">Photos</a><a href="#contact">Contact</a></nav>
+  <div data-v="home">
   <h1><span>Jihoon</span> <span>Park</span></h1>
-  <svg viewBox="0 0 1200 480" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of the Seattle skyline with the Space Needle, Mount Rainier, a stadium, a ferry and a golf flag. One hundred hotel windows light up to show occupancy">
+  <div id="slot-home"><div id="scene"><canvas id="sky" aria-hidden="true"></canvas><svg viewBox="0 0 1200 480" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of the Seattle skyline with the Space Needle, Mount Rainier, a stadium, a ferry and a golf flag. One hundred hotel windows light up to show occupancy">
     <defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop stop-color="var(--w1)"/><stop offset="1" stop-color="var(--w2)"/></linearGradient>
     <linearGradient id="b" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#ffe9b8" stop-opacity=".55"/><stop offset="1" stop-color="#ffe9b8" stop-opacity="0"/></linearGradient><clipPath id="m"><path d="M170 330C300 290 370 200 440 130Q470 98 500 104Q530 92 556 124C630 210 710 292 850 330Z"/></clipPath></defs>
     <g id="stars" fill="#fff"></g><circle cx="1085" cy="178" r="38" fill="var(--sun)"/>
@@ -119,18 +142,22 @@ footer p{font-size:19px;font-weight:600}
     <ellipse cx="850" cy="437" rx="13" ry="3.5" fill="var(--trees)"/><path d="M850 437V362" stroke="var(--needle)" stroke-width="4"/><path fill="var(--accent)" d="M852 362L892 375 852 389Z"/><circle cx="812" cy="437" r="5" fill="var(--needle)"/>
     <g id="trees"></g>
     <path fill="var(--trees)" d="M0 473H1200V480H0Z"/>
-  </svg>
-  <div class="shore"><div class="in">
-    <p class="hello">I’m a University of Washington student. I’ve worked a Starbucks bar, a clinic front desk in Seoul and a school kitchen, and studied what sports do to Seattle’s hotel and home prices for a club project.</p>
-    <div><div class="read" aria-live="polite"><b id="pct">90%</b><p id="cap">of Seattle hotel rooms were booked during the Seahawks playoffs. Each lit window is 1%.</p></div>
-    <div class="pick" id="pick" role="group" aria-label="Choose an event to light the hotel windows"></div></div>
-  </div></div>
+  </svg></div></div>
+  <div class="shore"><div class="in"><p class="hello">I’m a University of Washington student. I’ve worked a Starbucks bar, a clinic front desk in Seoul and a school kitchen, and studied what sports do to Seattle’s hotel and home prices for a club project.</p></div></div>
+  <div class="tiles"><a class="t-project" href="#project"><b>Project</b><span>Do sports make Seattle more expensive?</span></a><a class="t-work" href="#work"><b>Work</b><span>Starbucks, a clinic in Seoul and a school kitchen</span></a><a class="t-campus" href="#campus"><b>Campus</b><span>Applied Analytics Club, KSEA, KSU and golf</span></a><a class="t-education" href="#education"><b>Education</b><span>University of Washington, and my skills</span></a><a class="t-photos" href="#photos"><b>Photos</b><span>Night, sky and sunset on Fujifilm</span></a><a class="t-contact" href="#contact"><b>Contact</b><span>Say hello</span></a></div>
+  </div>
 </header>
 <main>
-<section class="band" id="project"><div class="in">
+<section data-v="project"><div class="band"><div class="in">
   <p class="by">My part of a group project, UW Applied Analytics Club, November 2026</p>
   <h2>Do sports make Seattle more expensive?</h2>
   <p class="lede">For hotels, yes, for a few nights at a time. For homes near the stadiums, the data showed no sign of it. Our group looked at how pro sports affect the local economy, and I worked on hotel and home prices.</p>
+  </div></div>
+  <div class="stage"><div id="slot-project"></div><div class="shore"><div class="in ctl">
+    <div class="read" aria-live="polite"><b id="pct">90%</b><p id="cap">of Seattle hotel rooms were booked during the Seahawks playoffs. Each lit window is 1%.</p></div>
+    <div><p>How full do Seattle’s hotels get? Pick a night.</p><div class="pick" id="pick" role="group" aria-label="Choose an event to light the hotel windows"></div></div>
+  </div></div></div>
+  <div class="band" style="padding-top:0"><div class="in">
   <div class="act"><div class="huge">+19%</div><div><h3>Hotel prices jump the night before a Seahawks home game</h3><p>That is about $45 more a night within 5 miles of Lumen Field. Fans arrive a day early, so the night before rises more than game night itself (+11%).</p></div></div>
   <div class="act"><div><h3>The World Cup raised prices without adding many guests</h3><p>June 19, 2026 match day against the same date in 2025. Rates reached $340. On the June 15 match day, occupancy fell 9.8%.</p></div>
     <div><div class="bar hot"><span>Room rate<b>+64%</b></span><i style="width:100%"></i></div><div class="bar"><span>Rooms filled<b>+3%</b></span><i style="width:4.7%"></i></div></div></div>
@@ -141,10 +168,10 @@ footer p{font-size:19px;font-weight:600}
     <div><h3>How I tested it</h3><p>For homes, I wrote a Python script that downloaded and cleaned 26 years of Zillow data, 10,303 monthly values in all. Census data gave each ZIP code’s distance from the stadiums. Hotel figures came from published studies.</p></div>
     <div><h3>What the data can’t prove</h3><p>This is correlation, not proof. Stadium areas are mostly condos, and remote work hit downtown hard. The next step is a difference-in-differences test on daily hotel prices.</p></div>
     <a class="go" href="https://claude.ai/artifact/RVERZb2a7wU7uvXGHLA1kp">See the full slides</a>
-    <p class="src">Sources: Engine NFL hotel study 2025–26; CoStar/STR via news coverage; Visit Seattle; Zillow Home Value Index; US Census. Hotel occupancy at the top of this page comes from the same slides.</p>
+    <p class="src">Sources: Engine NFL hotel study 2025–26; CoStar/STR via news coverage; Visit Seattle; Zillow Home Value Index; US Census. Hotel occupancy figures come from the same slides.</p>
   </div>
-</div></section>
-<section class="band dusk" id="work"><div class="in">
+</div></div><a class="next" href="#work"><span>Next</span><b>Work experience</b></a></section>
+<section class="dusk" data-v="work"><div class="band"><div class="in">
   <h2>Work experience</h2>
   <div class="jobs">
 <article><svg viewBox="0 0 360 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#f2b08a" d="M0 0h360v200H0z"/><path fill="#c96f4a" d="M0 158h360v42H0z"/><path fill="#a9532f" d="M128 172h150l-20 10H140z"/><path fill="#fff" d="M134 62h92l-12 114h-68z"/><path fill="#dfe8e8" d="M186 62h40l-12 114h-28z"/><path fill="#0e4a58" d="M139 100h82l-5 44h-72z"/><path fill="#0a3843" d="M186 100h35l-5 44h-30z"/><path fill="#12313a" d="M128 50h104v14H128zM138 38h84v12h-84z"/><path fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" d="M166 28q-8-9 0-18M192 28q-8-9 0-18"/></svg><h3>Starbucks</h3><p class="role">Barista &amp; Operations Team Member</p><p>Seattle, WA<br>June 2026 – present</p>
@@ -153,8 +180,8 @@ footer p{font-size:19px;font-weight:600}
     <ul><li>Entered digital patient intake records and verified identification under strict privacy rules.</li><li>Worked directly with medical staff to keep patients moving from reception to treatment.</li><li>Handled confidential documents, record audits, archiving and patient questions.</li></ul></article>
 <article><svg viewBox="0 0 360 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#0e4a58" d="M0 0h360v200H0z"/><path fill="#0a3843" d="M0 172h360v28H0z"/><circle cx="142" cy="88" r="22" fill="#e2603d"/><circle cx="184" cy="82" r="24" fill="#c8401f"/><circle cx="224" cy="90" r="20" fill="#e2603d"/><path fill="#7fb069" d="M182 60q4-18 22-20-2 18-22 20zM140 68q0-14 14-18 2 14-14 18z"/><path fill="#e9b872" d="M106 94h148v78H106z"/><path fill="#c98f49" d="M106 116h148v6H106zM106 142h148v6H106zM226 94h28v78h-28z"/><circle cx="130" cy="176" r="9" fill="#e9f3f2"/><circle cx="230" cy="176" r="9" fill="#e9f3f2"/></svg><h3>The Stony Brook School Dining Services</h3><p class="role">Kitchen Operations Lead</p><p>Stony Brook, NY<br>September 2024 – May 2026, community service</p>
     <ul><li>Supervised student volunteers staging, sorting and portioning food for campus-wide dining programs.</li><li>Coordinated supply carts and heavy freight safely across several dining buildings.</li><li>Kept the stockroom organized and on a rotation schedule.</li></ul></article>
-  </div></div></section>
-<section class="band day" id="campus"><div class="in">
+  </div></div></div><a class="next" href="#campus"><span>Next</span><b>On campus</b></a></section>
+<section class="day" data-v="campus"><div class="band"><div class="in">
   <h2>On campus</h2>
   <ul class="org">
     <li><h3>Applied Analytics Club</h3><p>Hotel and home price research for the Seattle sports project</p></li>
@@ -162,37 +189,36 @@ footer p{font-size:19px;font-weight:600}
     <li><h3>KSU</h3><p>Marketing team</p></li>
     <li><h3>Golf club</h3><p>Member, University of Washington</p></li>
   </ul>
-</div></section>
-<section class="band noon" id="education"><div class="in two">
+</div></div><a class="next" href="#education"><span>Next</span><b>Education</b></a></section>
+<section class="noon" data-v="education"><div class="band"><div class="in two">
   <div><h2>Education</h2><ul class="edu"><li><h3>University of Washington</h3><p>Undergraduate student, Seattle, WA<br>Expected graduation June 2030</p></li><li><h3>The Stony Brook School</h3><p>High school diploma, Stony Brook, NY<br>Graduated May 2026</p></li></ul></div>
   <div><h2>Skills</h2><ul class="edu"><li><h3>Languages</h3><p>Korean (native), English (fluent)</p></li><li><h3>Data</h3><p>Python for downloading and cleaning data</p></li><li><h3>Records</h3><p>Records management, data digitization, document archiving</p></li><li><h3>Operations</h3><p>Inventory staging, material handling, fast-paced customer service</p></li></ul></div>
-</div></section>
-<section class="band" id="photos"><div class="in ph"><h2>Photography</h2><p>I shoot on Fujifilm cameras and post as FollowTheLight, <span lang="ko">빛을 따라서</span>. See more on Instagram at <a href="https://www.instagram.com/ftl2025_/">@ftl2025_</a>.</p></div>
+</div></div><a class="next" href="#photos"><span>Next</span><b>Photography</b></a></section>
+<section data-v="photos"><div class="band ph0"><div class="in ph"><h2>Photography</h2><p>I shoot on Fujifilm cameras and post as FollowTheLight, <span lang="ko">빛을 따라서</span>. See more on Instagram at <a href="https://www.instagram.com/ftl2025_/">@ftl2025_</a>.</p></div>
   <div class="gal">
     <figure><img src="photos/fireworks.jpg" width="1554" height="1088" loading="lazy" alt="Two pink fireworks bursting over a river at night, with a lit orange truss bridge and long white and red trails of highway traffic"><figcaption><b>Fireworks over the river</b><span>47mm, f/8, 6 seconds, ISO 200</span></figcaption></figure>
     <figure><img src="photos/gull-moon.jpg" width="1554" height="1088" loading="lazy" alt="A gull gliding across a clear blue sky above a pale daytime moon"><figcaption><b>Gull and daytime moon</b><span>90mm, f/2, 1/640 second, ISO 200</span></figcaption></figure>
     <figure><img src="photos/sunset-plane.jpg" width="1554" height="1088" loading="lazy" alt="A plane flying low over a half-set sun, with a deep red sky and dark water below"><figcaption><b>Plane over the setting sun</b><span>200mm, f/8, 1/640 second, ISO 400</span></figcaption></figure>
-  </div>
-</section>
+  </div></div><a class="next" href="#contact"><span>Next</span><b>Get in touch</b></a></section>
 </main>
-<footer class="band" id="contact"><div class="in"><h2 style="font-size:clamp(30px,4vw,48px)">Get in touch</h2><a class="mail" href="mailto:jihoop@uw.edu">jihoop@uw.edu</a><p>Seattle, WA</p></div></footer>
+<footer class="band" data-v="contact"><div class="in"><h2 style="font-size:clamp(30px,4vw,48px)">Get in touch</h2><a class="mail" href="mailto:jihoop@uw.edu">jihoop@uw.edu</a><p>Seattle, WA</p><p style="margin-top:28px"><a href="#home">Back to the start</a></p></div></footer>
 <script>
 {
 const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)');
 $('stars').innerHTML=Array.from({length:60},(_,i)=>`<circle cx="${i*197%1200}" cy="${i*71%190}" r="${1+i%3*.4}" opacity="${.35+i%4*.15}"/>`).join('');
 // fireworks
-const cv=$('sky'),cx=cv.getContext('2d'),hero=$('top');let P=[],run=0,last=0;
+const cv=$('sky'),cx=cv.getContext('2d'),scene=$('scene'),hero=cv;let P=[],run=0,last=0;
 const tick=t=>{const d=Math.min((t-last)/16.7,3)||1;last=t;cx.clearRect(0,0,cv.width,cv.height);
 P=P.filter(p=>(p.l-=.013*d)>0);
 for(const p of P){const ox=p.x,oy=p.y;p.vx*=.975;p.vy=p.vy*.975+.035*p.s*d;p.x+=p.vx*d;p.y+=p.vy*d;cx.globalAlpha=Math.min(1,p.l*1.6);cx.strokeStyle=p.c;cx.lineWidth=2.2*p.s;cx.beginPath();cx.moveTo(ox-p.vx*2,oy-p.vy*2);cx.lineTo(p.x,p.y);cx.stroke()}
 cx.globalAlpha=1;if(P.length)requestAnimationFrame(tick);else run=0};
-const burst=(x,y)=>{if(calm.matches)return;const s=Math.min(devicePixelRatio||1,2),b=hero.getBoundingClientRect();
+const burst=(x,y)=>{if(calm.matches)return;const s=Math.min(devicePixelRatio||1,2),b=hero.getBoundingClientRect();if(!b.width)return;
 if(cv.width!==Math.round(b.width*s)||cv.height!==Math.round(b.height*s)){cv.width=Math.round(b.width*s);cv.height=Math.round(b.height*s)}
 const C=['#ff6f7d','#ffb3a8','#ffd58a'],k=Math.max(.6,Math.min(1.2,b.width/1000));
 for(let i=0;i<90;i++){const a=i/90*6.283,v=(2+Math.random()*4.4)*s*k;P.push({x:x*s,y:y*s,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:.7+Math.random()*.4,c:C[i%3],s})}
 if(!run){run=1;last=performance.now();requestAnimationFrame(tick)}};
-const salvo=n=>{const b=hero.getBoundingClientRect(),q=hero.querySelector('svg').getBoundingClientRect(),y=q.top-b.top;for(let i=0;i<n;i++)setTimeout(()=>burst(b.width*(.12+Math.random()*.76),y+q.height*(Math.random()*.4-.05)),i*330)};
-hero.querySelector('svg').addEventListener('click',e=>{const b=hero.getBoundingClientRect();burst(e.clientX-b.left,e.clientY-b.top)});
+const salvo=n=>{const b=hero.getBoundingClientRect(),q=scene.querySelector('svg').getBoundingClientRect(),y=q.top-b.top;for(let i=0;i<n;i++)setTimeout(()=>burst(b.width*(.12+Math.random()*.76),y+q.height*(Math.random()*.4-.05)),i*330)};
+scene.querySelector('svg').addEventListener('click',e=>{const b=hero.getBoundingClientRect();burst(e.clientX-b.left,e.clientY-b.top)});
 // hotel windows
 const R=[4,5,3,6,5,8,6,6,4,3],city=$('city');
 city.innerHTML=R.map((n,i)=>{const x=316+i*42,h=n*17+14,y=352-h;let g=`<path fill="var(--city)" d="M${x} ${y}h40v${h}h-40z"/><path fill="var(--citys)" d="M${x+33} ${y}h7v${h}h-7z"/>`;
@@ -206,8 +232,8 @@ const pick=$('pick');
 pick.innerHTML=E.map((e,i)=>`<button type="button" id="ev${i}">${e[0]}</button>`).join('');
 const show=i=>{[...pick.children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i));const e=E[i];
 W.forEach(([k,w])=>w.classList.toggle('on',k<Math.round(e[1])));$('glow').classList.toggle('on',i>0);
-$('pct').textContent=e[2];$('cap').textContent=e[3]+' Each lit window is 1%.';if(i)salvo(i+2)};
-pick.addEventListener('click',e=>{const i=[...pick.children].indexOf(e.target);if(i>=0)show(i)});show(2);
+$('pct').textContent=e[2];$('cap').textContent=e[3]+' Each lit window is 1%.';};
+pick.addEventListener('click',e=>{const i=[...pick.children].indexOf(e.target);if(i>=0){show(i);if(i)salvo(i+2)}});show(2);
 // guess
 const g=$('guess'),lab=()=>{$('val').textContent='+'+g.value+'%'};
 g.addEventListener('input',()=>{lab();$('ans').textContent=''});lab();
@@ -215,6 +241,15 @@ $('check').addEventListener('click',()=>{const n=+g.value,d=Math.abs(n-9);$('val
 $('ans').textContent=(d<=2?`You guessed ${n}%. Very close.`:`You guessed ${n}%, ${d} points too ${n>9?'high':'low'}.`)+' Pioneer Square rose just 9%, against 43% for Seattle overall.'});
 const T=[[950,446,74],[990,444,100],[1035,446,84],[1080,442,120],[1130,444,92],[1175,442,112]];
 document.getElementById('trees').innerHTML=T.map(([x,y,h])=>[0,1,2].map(k=>{const t=y-h+k*h*.24,b=t+h*.5,w=h*(.17+k*.07);return `<path fill="var(--tree)" d="M${x} ${t}L${x+w} ${b}H${x-w}Z"/><path fill="var(--trees)" d="M${x} ${t}L${x+w} ${b}H${x}Z"/>`}).join('')).join('');
+// pages
+const root=document.documentElement,go=first=>{const v=(/^#(project|work|campus|education|photos|contact)$/.exec(location.hash)||[,'home'])[1];
+root.dataset.view=v;P=[];
+if(v==='home'||v==='project')$('slot-'+v).append(scene);
+let name='';document.querySelectorAll('nav a').forEach(a=>{const on=a.hash==='#'+v;if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');if(on&&v!=='home')name=a.textContent+' | '});
+document.title=name+'Jihoon Park';
+if(!first){scrollTo({top:0,behavior:'instant'});const h=document.querySelector(`[data-v=${v}] h1,[data-v=${v}] h2`);h.tabIndex=-1;h.focus({preventScroll:true})}
+if(v==='home')salvo(4)};
+addEventListener('hashchange',()=>go(false));go(true);
 }
 </script>
 </body>
